@@ -2,7 +2,7 @@
 
 - 💻 **Kubernetes, GitHub Actions, Docker, AWS, Terraform**
 - 🌐 **ASP.NET Core(C#), JavaScript, Java, HTML, CSS, SQL...**
-- 📧 How to reach me **mgilnombela@gmail.com || https://www.linkedin.com/in/marcelino-gil-nombela/**
+- 📧 How to reach me **mgilnombela@gmail.com
 
 <br>
 <!--Stack-->
