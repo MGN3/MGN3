@@ -34,10 +34,10 @@
 <br>
 
 ## Stats
-<!--Trophies
+<!--Trophies-->
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mgn3&theme=onedark" alt="mgn3" /></a></p>
 <br>
--->
+
 <!--Stats box -->
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=mgn3&show_icons=true&locale=en&layout=compact" alt="mgn3" /></p>
 
@@ -45,12 +45,12 @@
 
 <br><br>
 <hr>
-<!--Socials
+<!--Socials-->
 <p align="center">
 <a href="https://twitter.com/@mgilnombela" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@mgilnombela" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/marcelino-gil-nombela" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="marcelino-gil-nombela" height="30" width="40" /></a>
 </p>
--->
+
 <!--Visits counter-->
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=mgn3&label=Profile%20views&color=0e75b6&style=flat" alt="mgn3" /> </p>
 
