@@ -34,14 +34,14 @@
 <br>
 
 ## Stats
-<!--Trophies-->
+<!--Trophies
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mgn3&theme=onedark" alt="mgn3" /></a></p>
 <br>
-
+-->
 <!--Stats box -->
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=mgn3&show_icons=true&locale=en&layout=compact" alt="mgn3" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mgn3&show_icons=true&locale=en" alt="mgn3" /></p>
+<!--<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mgn3&show_icons=true&locale=en" alt="mgn3" /></p> -->
 
 <br><br>
 <hr>
