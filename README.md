@@ -51,6 +51,6 @@
 <a href="https://linkedin.com/in/marcelino-gil-nombela" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="marcelino-gil-nombela" height="30" width="40" /></a>
 </p>
 -->
-<!--Visits counter
+<!--Visits counter-->
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=mgn3&label=Profile%20views&color=0e75b6&style=flat" alt="mgn3" /> </p>
--->
+
